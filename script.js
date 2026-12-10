@@ -4,8 +4,11 @@ function isSameType(value1, value2) {
 	
 	if(Number.isNaN(value1) && Number.isNaN(value2)){
 		return true;
-	}else if((!isNaN(value1) && isNaN(value2)) || isNaN(value1) && !isNaN(value2)){
+	}else if((Number.isNaN(value1) && !Number.isNaN(value2)) || !Number.isNaN(value1) && Number.isNaN(value2)){
 		return false;
+	}else if((typeof value1=="string" && typeof value2=="number") || 
+			 (typeof value1=="number" && typeof value2=="string")){
+	    	return false;
 	}
 	return true;
 }
