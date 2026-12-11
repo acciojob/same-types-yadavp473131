@@ -25,3 +25,4 @@ let value1 = parseInput(prompt("Enter Start of the Range."));
 let value2 = parseInput(prompt("Enter End Of the Range."));
 alert(isSameType(value1, value2));
 
+
